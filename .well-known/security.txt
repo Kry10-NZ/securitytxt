@@ -1,0 +1,23 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Contact: mailto:security@kry10.com
+Expires: 2027-11-23T11:00:00.000Z
+Encryption: https://raw.githubusercontent.com/Kry10-NZ/securitytxt/refs/heads/main/.well-known/security-public-key.asc
+Preferred-Languages: en
+Canonical: https://raw.githubusercontent.com/Kry10-NZ/securitytxt/refs/heads/main/.well-known/security.txt
+Policy: https://www.kry10.com/company/support/vulnerability-disclosure-policy/
+-----BEGIN PGP SIGNATURE-----
+
+iQHPBAEBCAA5FiEE7tyrANT+A6nzx3vMZ7ALW+CZePcFAmsE6f8bFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMCwzAAoJEGewC1vgmXj3RrsL/3A2T2gvjhJo7cUZqdzr
+hHL7ND+/GiotDDqGJwx9AjcpU5EO1egcLne5ji9HNl7umzgzA3dKi/Hg0JEt/nqD
+/pQc+mMSxrIzM/arnG1sB6GDJx91+I6oEAjQ536tE3JQkZvRqZACiPX8p9J15hWP
+E6Z8rExUyZ5DfIyLq17V/di4IJihDR+DQzglgHKAT1AEe6ljhPDHCDUR76b29bi7
+FQKjF+N44mHvEErliri4KCtEf0wh6m80CMpNW8eo5Fk99OydTaaHdGoKF0FDWx/u
+6NVIxyn1soIEsjJIV7MvIJwfRPwleKxYd2u15vZPCOUsBLyf6fi00X9fF2OCQx4M
+UAe9aQM869+X8RJcmQEn/qyGsUIAF0asdAu+f834yvyT5ua2KHFjwFoAnxL6qczu
+MZFiGX6Po/PAHzmRsLlgpIkT2Fb9N1TDJvphzyLGvSf+962IiPay0xSQ35bmdhri
+/VeDJ0Pr7sv+k9KktDKN4BkrMh5NwodQFlLPhZat6vZ06g==
+=YakF
+-----END PGP SIGNATURE-----
