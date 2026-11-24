@@ -9,9 +9,9 @@ on our website hasn't been tampered with before you send us a vulnerability repo
 
 | Field       | Value |
 |-------------|-------|
-| File        | [`security-public-key.asc`](./security-public-key.asc) |
+| File        | [`security-public-key.asc`](./.well-known/security-public-key.asc) |
 | User ID     | `Kry10 <security@kry10.com>` |
-| Fingerprint | `EEDC AB00 D4FE 03A9 F3C7  7BCC 67B0 0B5B E099 78F7` |
+| Fingerprint | `EEDC AB00 D4FE 03A9 F3C7 7BCC 67B0 0B5B E099 78F7` |
 | Algorithm   | RSA 3072 |
 | Created     | 2025-01-31 |
 | Expires     | 2027-01-31 |
@@ -21,7 +21,7 @@ on our website hasn't been tampered with before you send us a vulnerability repo
 ### 1. Check the fingerprint of the file in this repo
 
 ```sh
-gpg --show-keys --with-fingerprint security-public-key.asc
+gpg --show-keys --with-fingerprint .well-known/security-public-key.asc
 ```
 
 `--show-keys` displays the key without importing it. The fingerprint must match the one
@@ -33,7 +33,7 @@ All commits to this repository are signed. To see when the key file changed and 
 signed each change:
 
 ```sh
-git log --show-signature -- security-public-key.asc
+git log --show-signature -- .well-known/security-public-key.asc
 ```
 
 An unexpected or unsigned change to the key file is a red flag. If you see one, please
@@ -46,7 +46,7 @@ recommended by [RFC 9116](https://www.rfc-editor.org/rfc/rfc9116)).
 
 ```sh
 # Import the key once you've verified its fingerprint
-gpg --import security-public-key.asc
+gpg --import .well-known/security-public-key.asc
 
 # Download and verify security.txt
 curl -sSO https://www.kry10.com/.well-known/security.txt
